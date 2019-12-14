@@ -1,1 +1,3 @@
-Welcome to the linux-setup wiki!
+My notes from few linux topics:
+
+* [[systemd]]

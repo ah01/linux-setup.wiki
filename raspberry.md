@@ -12,3 +12,11 @@ network={
     key_mgmt=WPA-PSK
 }
 ```
+
+## Red prompt for root
+
+```
+PS1='${debian_chroot:+($debian_chroot)}\[\033[01;31m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w \$\[\033[00m\] '
+```
+
+- https://misc.flogisoft.com/bash/tip_colors_and_formatting

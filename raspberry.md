@@ -13,6 +13,12 @@ network={
 }
 ```
 
+## Boot from USB
+
+- for RPI4 there is no option for boot without SD card (for now)
+- https://www.stewright.me/2019/10/run-raspbian-from-a-usb-or-ssd-on-a-raspberry-pi-4/
+
+
 ## Red prompt for root
 
 ```
